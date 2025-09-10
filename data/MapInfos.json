@@ -1,0 +1,23 @@
+[
+null,
+{"id":1,"expanded":true,"name":"普通城鎮","order":1,"parentId":0,"scrollX":996,"scrollY":1239},
+{"id":2,"expanded":false,"name":"醫院","order":12,"parentId":1,"scrollX":996,"scrollY":1239},
+{"id":3,"expanded":true,"name":"旅館 1F","order":2,"parentId":1,"scrollX":996,"scrollY":1239},
+{"id":4,"expanded":true,"name":"旅館 2F","order":3,"parentId":3,"scrollX":996,"scrollY":1239},
+{"id":5,"expanded":false,"name":"廢棄的房子","order":4,"parentId":1,"scrollX":996,"scrollY":1239},
+{"id":6,"expanded":true,"name":"車庫","order":13,"parentId":1,"scrollX":996,"scrollY":1239},
+{"id":7,"expanded":false,"name":"實驗室","order":5,"parentId":1,"scrollX":996,"scrollY":1239},
+{"id":8,"expanded":true,"name":"房間1","order":18,"parentId":11,"scrollX":2278,"scrollY":1251},
+{"id":9,"expanded":true,"name":"賭場","order":11,"parentId":1,"scrollX":996,"scrollY":1239},
+{"id":10,"expanded":false,"name":"下水道","order":14,"parentId":1,"scrollX":996,"scrollY":1239},
+{"id":11,"expanded":true,"name":"惡魔城堡 1F","order":15,"parentId":0,"scrollX":2278,"scrollY":1251},
+{"id":12,"expanded":true,"name":"惡魔城堡 2F","order":16,"parentId":11,"scrollX":1356,"scrollY":1224},
+{"id":13,"expanded":false,"name":"惡魔城堡 3F","order":17,"parentId":12,"scrollX":2278,"scrollY":1251},
+{"id":14,"expanded":true,"name":"別墅 1F","order":6,"parentId":1,"scrollX":996,"scrollY":1239},
+{"id":15,"expanded":false,"name":"別墅 2F","order":7,"parentId":14,"scrollX":996,"scrollY":1239},
+{"id":16,"expanded":true,"name":"房間2","order":19,"parentId":8,"scrollX":1356,"scrollY":1223},
+null,
+{"id":18,"expanded":false,"name":"大廈","order":10,"parentId":1,"scrollX":996,"scrollY":1239},
+{"id":19,"expanded":false,"name":"房子 1","order":8,"parentId":1,"scrollX":996,"scrollY":1239},
+{"id":20,"expanded":false,"name":"房子 2","order":9,"parentId":1,"scrollX":996,"scrollY":1239}
+]
